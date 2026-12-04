@@ -7,8 +7,8 @@
   "Oil Trend/Carry BNO": 10000.0
  },
  "last_bar": {
-  "BTC OBV Momentum": "2026-12-01",
-  "BTC AC Momentum": "2026-12-01",
+  "BTC OBV Momentum": "2026-12-02",
+  "BTC AC Momentum": "2026-12-02",
   "Oil Trend/Carry BNO": "2026-12-02"
  },
  "drift_pct": {
@@ -16,28 +16,28 @@
   "BTC AC Momentum": 0.0,
   "Oil Trend/Carry BNO": -0.0
  },
- "ticks": 39,
- "last_tick_utc": "2026-12-02T21:58:18+00:00",
+ "ticks": 40,
+ "last_tick_utc": "2026-12-04T01:24:41+00:00",
  "latest": {
   "BTC OBV Momentum": {
-   "last_bar": "2026-12-01",
+   "last_bar": "2026-12-02",
    "new_days": 1,
    "next_open": {
     "BTC-USD": "short"
    },
-   "equity": 11611.83,
+   "equity": 11706.75,
    "position": {
     "BTC-USD": "short 100%"
    },
    "status": "updated"
   },
   "BTC AC Momentum": {
-   "last_bar": "2026-12-01",
+   "last_bar": "2026-12-02",
    "new_days": 1,
    "next_open": {
     "BTC-USD": "short"
    },
-   "equity": 12297.97,
+   "equity": 12389.63,
    "position": {
     "BTC-USD": "short 100%"
    },
@@ -53,7 +53,7 @@
    "position": {
     "BNO": "long 40%"
    },
-   "status": "updated"
+   "status": "up to date"
   }
  }
 }
